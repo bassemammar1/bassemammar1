@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="122" viewBox="0 0 860 122">
+  <rect width="860" height="122" fill="#0d1117"/>
+  <rect x="0" y="5" width="123.0" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+<circle cx="18.0" cy="21.0" r="4.0" fill="#f7df1e"/>
+<text x="30" y="21.0" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#c9d1d9">JavaScript</text>
+<rect x="131.0" y="5" width="123.0" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+<circle cx="149.0" cy="21.0" r="4.0" fill="#3178c6"/>
+<text x="161.0" y="21.0" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#c9d1d9">TypeScript</text>
+<rect x="262.0" y="5" width="70.5" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+<circle cx="280.0" cy="21.0" r="4.0" fill="#777bb4"/>
+<text x="292.0" y="21.0" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#c9d1d9">PHP</text>
+<rect x="340.5" y="5" width="85.5" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+<circle cx="358.5" cy="21.0" r="4.0" fill="#61dafb"/>
+<text x="370.5" y="21.0" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#c9d1d9">React</text>
+<rect x="434.0" y="5" width="100.5" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+<circle cx="452.0" cy="21.0" r="4.0" fill="#000"/>
+<text x="464.0" y="21.0" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#c9d1d9">Next.js</text>
+<rect x="542.5" y="5" width="100.5" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+<circle cx="560.5" cy="21.0" r="4.0" fill="#339933"/>
+<text x="572.5" y="21.0" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#c9d1d9">Node.js</text>
+<rect x="651.0" y="5" width="100.5" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+<circle cx="669.0" cy="21.0" r="4.0" fill="#000"/>
+<text x="681.0" y="21.0" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#c9d1d9">Express</text>
+<rect x="0" y="45" width="100.5" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+<circle cx="18.0" cy="61.0" r="4.0" fill="#dd0031"/>
+<text x="30" y="61.0" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#c9d1d9">Angular</text>
+<rect x="108.5" y="45" width="100.5" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+<circle cx="126.5" cy="61.0" r="4.0" fill="#ff2d20"/>
+<text x="138.5" y="61.0" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#c9d1d9">Laravel</text>
+<rect x="217.0" y="45" width="100.5" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+<circle cx="235.0" cy="61.0" r="4.0" fill="#02569b"/>
+<text x="247.0" y="61.0" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#c9d1d9">Flutter</text>
+<rect x="325.5" y="45" width="138.0" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+<circle cx="343.5" cy="61.0" r="4.0" fill="#61dafb"/>
+<text x="355.5" y="61.0" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#c9d1d9">React Native</text>
+<rect x="471.5" y="45" width="85.5" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+<circle cx="489.5" cy="61.0" r="4.0" fill="#4479a1"/>
+<text x="501.5" y="61.0" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#c9d1d9">MySQL</text>
+<rect x="565.0" y="45" width="123.0" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+<circle cx="583.0" cy="61.0" r="4.0" fill="#336791"/>
+<text x="595.0" y="61.0" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#c9d1d9">PostgreSQL</text>
+<rect x="696.0" y="45" width="100.5" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+<circle cx="714.0" cy="61.0" r="4.0" fill="#47a248"/>
+<text x="726.0" y="61.0" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#c9d1d9">MongoDB</text>
+<rect x="0" y="85" width="108.0" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+<circle cx="18.0" cy="101.0" r="4.0" fill="#3ecf8e"/>
+<text x="30" y="101.0" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#c9d1d9">Supabase</text>
+<rect x="116.0" y="85" width="108.0" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+<circle cx="134.0" cy="101.0" r="4.0" fill="#ffca28"/>
+<text x="146.0" y="101.0" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#c9d1d9">Firebase</text>
+<rect x="232.0" y="85" width="70.5" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+<circle cx="250.0" cy="101.0" r="4.0" fill="#ff9900"/>
+<text x="262.0" y="101.0" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#c9d1d9">AWS</text>
+<rect x="310.5" y="85" width="123.0" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+<circle cx="328.5" cy="101.0" r="4.0" fill="#f38020"/>
+<text x="340.5" y="101.0" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#c9d1d9">Cloudflare</text>
+
+</svg>
